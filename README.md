@@ -4,6 +4,14 @@
   <img src="https://komarev.com/ghpvc/?username=nivedhz" alt="Profile Views">
 </p>
 
+
+## ⚙️ Programming
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge\&logo=rust\&logoColor=white)
+![C](https://img.shields.io/badge/C-000000?style=for-the-badge\&logo=c\&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-000000?style=for-the-badge\&logo=asm\&logoColor=white)
+
 ## 🛠 Tech Stack
 
 ### 🌐 Frontend
@@ -32,11 +40,6 @@
 ![Multer.js](https://img.shields.io/badge/Multer.js-white?style=for-the-badge)
 ![Supabase](https://img.shields.io/badge/Supabase-white?style=for-the-badge\&logo=supabase\&logoColor=green)
 
-### ⚙️ Programming
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge\&logo=rust\&logoColor=white)
-
 ### 🧪 Testing
 
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge\&logo=jest\&logoColor=white)
@@ -55,5 +58,6 @@
 ![Node.js (npm)](https://img.shields.io/badge/Node.js-npm-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge\&logo=eslint\&logoColor=white)
+![Makefile](https://img.shields.io/badge/Makefile-4B32C3?style=for-the-badge\&logo=makefile\&logoColor=white)
 
 
